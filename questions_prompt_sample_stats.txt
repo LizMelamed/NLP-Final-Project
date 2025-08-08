@@ -1,0 +1,11 @@
+📊 Sample statistics
+
+Unknown — total 929
+  Easy: 0
+  Medium: 0
+  Hard: 0
+
+Overall difficulty:
+  Easy: 0
+  Medium: 0
+  Hard: 0
