@@ -1,11 +1,111 @@
 📊 Sample statistics
 
-Unknown — total 929
+בא-קמא — total 46
+  Easy: 1
+  Medium: 25
+  Hard: 20
+
+בבא-בתרא — total 46
+  Easy: 1
+  Medium: 30
+  Hard: 15
+
+ביצה — total 46
   Easy: 0
-  Medium: 0
+  Medium: 31
+  Hard: 15
+
+ברכות — total 46
+  Easy: 3
+  Medium: 29
+  Hard: 14
+
+יבמות — total 46
+  Easy: 0
+  Medium: 29
+  Hard: 17
+
+יומא — total 46
+  Easy: 0
+  Medium: 31
+  Hard: 15
+
+כתובות — total 46
+  Easy: 0
+  Medium: 31
+  Hard: 15
+
+מגילה — total 46
+  Easy: 0
+  Medium: 38
+  Hard: 8
+
+מכות — total 46
+  Easy: 1
+  Medium: 29
+  Hard: 16
+
+נדרים — total 46
+  Easy: 4
+  Medium: 31
+  Hard: 11
+
+נזיר — total 46
+  Easy: 0
+  Medium: 31
+  Hard: 15
+
+סוכה — total 46
+  Easy: 3
+  Medium: 28
+  Hard: 15
+
+עבודה זרה — total 46
+  Easy: 0
+  Medium: 33
+  Hard: 13
+
+עירובין — total 46
+  Easy: 1
+  Medium: 30
+  Hard: 15
+
+פסחים — total 46
+  Easy: 0
+  Medium: 28
+  Hard: 18
+
+קידושין — total 46
+  Easy: 0
+  Medium: 27
+  Hard: 19
+
+ראש השנה — total 46
+  Easy: 0
+  Medium: 40
+  Hard: 6
+
+שבת — total 46
+  Easy: 9
+  Medium: 22
+  Hard: 15
+
+שקלים — total 46
+  Easy: 0
+  Medium: 43
+  Hard: 3
+
+תמורה — total 9
+  Easy: 0
+  Medium: 9
   Hard: 0
 
+תענית — total 46
+  Easy: 2
+  Medium: 38
+  Hard: 6
+
 Overall difficulty:
-  Easy: 0
-  Medium: 0
-  Hard: 0
+  Easy: 25
+  Medium: 633
+  Hard: 271
