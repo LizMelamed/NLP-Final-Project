@@ -1,0 +1,17 @@
+{
+  "model": "chatgpt_gpt_4o_mini_responses_20250825_003812",
+  "evaluation_date": "2025-08-25T15:17:05.102867",
+  "total_questions": 9096,
+  "metrics": {
+    "correct": 2313,
+    "incorrect": 4105,
+    "not_attempted": 90,
+    "errors": 2588,
+    "overall_correct": 0.254287598944591,
+    "correct_given_attempted": 0.3603926456840137,
+    "f_score": 0.29818228696661075,
+    "attempt_rate": 0.705584872471416,
+    "avg_confidence": 8.239704978488014,
+    "avg_generation_time": 8.552824538258578
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "model": "openai_gpt-4o-mini_20250915_094903",
+  "evaluation_date": "2025-09-15T09:51:38.201262",
+  "total_questions": 150,
+  "metrics": {
+    "correct": 48,
+    "incorrect": 101,
+    "not_attempted": 1,
+    "errors": 0,
+    "overall_correct": 0.32,
+    "correct_given_attempted": 0.3221476510067114,
+    "f_score": 0.3210702341137123,
+    "attempt_rate": 0.9933333333333333,
+    "avg_confidence": 8.366666666666667,
+    "avg_generation_time": 0.7664466666666666
+  }
+}

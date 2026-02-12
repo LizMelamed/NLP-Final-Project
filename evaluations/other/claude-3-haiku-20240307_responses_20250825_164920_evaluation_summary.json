@@ -1,0 +1,17 @@
+{
+  "model": "claude-3-haiku-20240307_responses_20250825_164920",
+  "evaluation_date": "2025-08-25T18:26:30.702212",
+  "total_questions": 9096,
+  "metrics": {
+    "correct": 1241,
+    "incorrect": 2467,
+    "not_attempted": 11,
+    "errors": 5377,
+    "overall_correct": 0.13643359718557607,
+    "correct_given_attempted": 0.3346817691477886,
+    "f_score": 0.19384567322711654,
+    "attempt_rate": 0.4076517150395778,
+    "avg_confidence": 8.570583490185534,
+    "avg_generation_time": 2.2521618293755554
+  }
+}

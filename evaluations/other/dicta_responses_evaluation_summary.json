@@ -1,0 +1,17 @@
+{
+  "model": "dictaLM",
+  "evaluation_date": "2025-08-26T10:59:01.904650",
+  "total_questions": 9096,
+  "metrics": {
+    "correct": 2216,
+    "incorrect": 6867,
+    "not_attempted": 13,
+    "errors": 0,
+    "overall_correct": 0.2436235708003518,
+    "correct_given_attempted": 0.24397225586260046,
+    "f_score": 0.24379778865724186,
+    "attempt_rate": 0.998570800351803,
+    "avg_confidence": 6.999779103158825,
+    "avg_generation_time": 0.466241534740543
+  }
+}
