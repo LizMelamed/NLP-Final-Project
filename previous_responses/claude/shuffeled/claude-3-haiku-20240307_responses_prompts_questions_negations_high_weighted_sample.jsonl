@@ -1,0 +1,200 @@
+{"id": "874_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 9", "generation_time": 0.485, "timestamp": "2025-09-07T14:33:57.166479", "error": false}
+{"id": "5476_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 0.485, "timestamp": "2025-09-07T14:33:57.167805", "error": false}
+{"id": "5530_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 0.485, "timestamp": "2025-09-07T14:33:57.169128", "error": false}
+{"id": "6064_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "ד\nConfidence: 9", "generation_time": 0.503, "timestamp": "2025-09-07T14:33:57.188798", "error": false}
+{"id": "7472_neg_all_except_wrong", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 0.509, "timestamp": "2025-09-07T14:33:57.193803", "error": false}
+{"id": "7847_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ד\nConfidence: 9", "generation_time": 0.459, "timestamp": "2025-09-07T14:33:58.933925", "error": false}
+{"id": "20516_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 9", "generation_time": 0.464, "timestamp": "2025-09-07T14:33:58.935177", "error": false}
+{"id": "9646_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 0.48, "timestamp": "2025-09-07T14:33:58.954549", "error": false}
+{"id": "3337_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "ד\nConfidence: 9", "generation_time": 0.528, "timestamp": "2025-09-07T14:33:59.022003", "error": false}
+{"id": "7740_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 9", "generation_time": 0.593, "timestamp": "2025-09-07T14:33:59.085094", "error": false}
+{"id": "1947_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ד\nConfidence: 9", "generation_time": 0.466, "timestamp": "2025-09-07T14:34:00.705066", "error": false}
+{"id": "2746_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 0.483, "timestamp": "2025-09-07T14:34:00.724233", "error": false}
+{"id": "5955_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "ב\nConfidence: 9", "generation_time": 0.532, "timestamp": "2025-09-07T14:34:00.786778", "error": false}
+{"id": "5419_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 0.493, "timestamp": "2025-09-07T14:34:00.820177", "error": false}
+{"id": "6079_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 10", "generation_time": 0.464, "timestamp": "2025-09-07T14:34:00.851626", "error": false}
+{"id": "679_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 0.48, "timestamp": "2025-09-07T14:34:02.486224", "error": false}
+{"id": "5836_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "ב\nConfidence: 9", "generation_time": 0.514, "timestamp": "2025-09-07T14:34:02.543335", "error": false}
+{"id": "5499_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ד\nConfidence: 9", "generation_time": 0.475, "timestamp": "2025-09-07T14:34:02.599939", "error": false}
+{"id": "7724_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ד\nConfidence: 8", "generation_time": 0.544, "timestamp": "2025-09-07T14:34:02.631035", "error": false}
+{"id": "4870_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ד\nConfidence: 9", "generation_time": 0.563, "timestamp": "2025-09-07T14:34:02.719378", "error": false}
+{"id": "3183_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 9", "generation_time": 0.44, "timestamp": "2025-09-07T14:34:04.231210", "error": false}
+{"id": "5261_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ד\nConfidence: 9", "generation_time": 0.458, "timestamp": "2025-09-07T14:34:04.303851", "error": false}
+{"id": "11129_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ד\nConfidence: 9", "generation_time": 0.443, "timestamp": "2025-09-07T14:34:04.347777", "error": false}
+{"id": "359_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 9", "generation_time": 0.48, "timestamp": "2025-09-07T14:34:04.415749", "error": false}
+{"id": "1587_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 8", "generation_time": 0.467, "timestamp": "2025-09-07T14:34:04.491549", "error": false}
+{"id": "20113_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 0.474, "timestamp": "2025-09-07T14:34:06.005443", "error": false}
+{"id": "851_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "ג\nConfidence: 9", "generation_time": 0.49, "timestamp": "2025-09-07T14:34:06.099235", "error": false}
+{"id": "9779_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 9", "generation_time": 0.485, "timestamp": "2025-09-07T14:34:06.138079", "error": false}
+{"id": "1390_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 9", "generation_time": 0.554, "timestamp": "2025-09-07T14:34:06.275006", "error": false}
+{"id": "10712_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 8", "generation_time": 0.486, "timestamp": "2025-09-07T14:34:06.279172", "error": false}
+{"id": "1396_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 9", "generation_time": 0.463, "timestamp": "2025-09-07T14:34:07.769800", "error": false}
+{"id": "20597_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "ב\nConfidence: 8", "generation_time": 0.456, "timestamp": "2025-09-07T14:34:07.860569", "error": false}
+{"id": "3514_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 8", "generation_time": 0.468, "timestamp": "2025-09-07T14:34:07.911263", "error": false}
+{"id": "1293_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ד\nConfidence: 9", "generation_time": 0.442, "timestamp": "2025-09-07T14:34:08.022446", "error": false}
+{"id": "6149_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 8", "generation_time": 0.457, "timestamp": "2025-09-07T14:34:08.038973", "error": false}
+{"id": "9907_neg_all_except_wrong", "model": "claude-3-haiku-20240307", "response": "Answer: ד\nConfidence: 9", "generation_time": 0.431, "timestamp": "2025-09-07T14:34:09.502822", "error": false}
+{"id": "6068_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 9", "generation_time": 0.452, "timestamp": "2025-09-07T14:34:09.613511", "error": false}
+{"id": "20267_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 0.453, "timestamp": "2025-09-07T14:34:09.666663", "error": false}
+{"id": "5381_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 0.457, "timestamp": "2025-09-07T14:34:09.797361", "error": false}
+{"id": "6857_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 9", "generation_time": 0.485, "timestamp": "2025-09-07T14:34:09.812177", "error": false}
+{"id": "11178_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "ב\nConfidence: 9", "generation_time": 0.451, "timestamp": "2025-09-07T14:34:11.255989", "error": false}
+{"id": "7787_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ד\nConfidence: 9", "generation_time": 0.469, "timestamp": "2025-09-07T14:34:11.384313", "error": false}
+{"id": "917_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 0.565, "timestamp": "2025-09-07T14:34:11.532405", "error": false}
+{"id": "20472_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "ג\nConfidence: 8", "generation_time": 0.502, "timestamp": "2025-09-07T14:34:11.617364", "error": false}
+{"id": "1624_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 9", "generation_time": 0.535, "timestamp": "2025-09-07T14:34:11.637856", "error": false}
+{"id": "9942_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 8", "generation_time": 0.484, "timestamp": "2025-09-07T14:34:13.041520", "error": false}
+{"id": "1660_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ד\nConfidence: 9", "generation_time": 0.442, "timestamp": "2025-09-07T14:34:13.131435", "error": false}
+{"id": "2316_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 8", "generation_time": 0.481, "timestamp": "2025-09-07T14:34:13.317164", "error": false}
+{"id": "622_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 9", "generation_time": 0.445, "timestamp": "2025-09-07T14:34:13.386752", "error": false}
+{"id": "2143_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 0.495, "timestamp": "2025-09-07T14:34:13.417551", "error": false}
+{"id": "7589_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 8", "generation_time": 0.535, "timestamp": "2025-09-07T14:34:14.881265", "error": false}
+{"id": "410_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "ג\nConfidence: 8", "generation_time": 0.543, "timestamp": "2025-09-07T14:34:14.979408", "error": false}
+{"id": "4082_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 0.499, "timestamp": "2025-09-07T14:34:15.118263", "error": false}
+{"id": "20090_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 0.469, "timestamp": "2025-09-07T14:34:15.156431", "error": false}
+{"id": "7676_neg_not_false", "model": "claude-3-haiku-20240307", "response": "ג\nConfidence: 9", "generation_time": 0.456, "timestamp": "2025-09-07T14:34:15.175755", "error": false}
+{"id": "1629_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "ב\nConfidence: 8", "generation_time": 0.468, "timestamp": "2025-09-07T14:34:16.652597", "error": false}
+{"id": "1548_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 0.47, "timestamp": "2025-09-07T14:34:16.754161", "error": false}
+{"id": "4515_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ד\nConfidence: 8", "generation_time": 0.446, "timestamp": "2025-09-07T14:34:16.926886", "error": false}
+{"id": "3030_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 8", "generation_time": 0.507, "timestamp": "2025-09-07T14:34:16.930470", "error": false}
+{"id": "20678_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: א\nConfidence: 9", "generation_time": 0.514, "timestamp": "2025-09-07T14:34:16.975206", "error": false}
+{"id": "5412_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "ד\nConfidence: 9", "generation_time": 0.482, "timestamp": "2025-09-07T14:34:18.436944", "error": false}
+{"id": "3347_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "ד\nConfidence: 8", "generation_time": 0.479, "timestamp": "2025-09-07T14:34:18.533761", "error": false}
+{"id": "5969_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 0.449, "timestamp": "2025-09-07T14:34:18.683393", "error": false}
+{"id": "308_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 0.453, "timestamp": "2025-09-07T14:34:18.684794", "error": false}
+{"id": "4395_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 9", "generation_time": 0.474, "timestamp": "2025-09-07T14:34:18.754438", "error": false}
+{"id": "6715_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "ג\nConfidence: 8", "generation_time": 0.482, "timestamp": "2025-09-07T14:34:20.224487", "error": false}
+{"id": "5549_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 9", "generation_time": 0.511, "timestamp": "2025-09-07T14:34:20.349603", "error": false}
+{"id": "5627_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 9", "generation_time": 0.473, "timestamp": "2025-09-07T14:34:20.461017", "error": false}
+{"id": "355_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 8", "generation_time": 0.493, "timestamp": "2025-09-07T14:34:20.479630", "error": false}
+{"id": "7137_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 10", "generation_time": 1.81, "timestamp": "2025-09-07T14:34:21.868799", "error": false}
+{"id": "9780_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 9", "generation_time": 1.716, "timestamp": "2025-09-07T14:34:23.242416", "error": false}
+{"id": "2852_neg_all_except_wrong", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 8", "generation_time": 0.459, "timestamp": "2025-09-07T14:34:23.632472", "error": false}
+{"id": "6609_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ד\nConfidence: 8", "generation_time": 0.541, "timestamp": "2025-09-07T14:34:25.088510", "error": false}
+{"id": "6060_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 8", "generation_time": 4.761, "timestamp": "2025-09-07T14:34:26.415716", "error": false}
+{"id": "6500_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 9", "generation_time": 5.821, "timestamp": "2025-09-07T14:34:27.586709", "error": false}
+{"id": "20458_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "ב\nConfidence: 9", "generation_time": 7.49, "timestamp": "2025-09-07T14:34:29.272197", "error": false}
+{"id": "3947_neg_not_false", "model": "claude-3-haiku-20240307", "response": "ב\nConfidence: 8", "generation_time": 5.28, "timestamp": "2025-09-07T14:34:30.217032", "error": false}
+{"id": "1826_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ד\nConfidence: 9", "generation_time": 4.691, "timestamp": "2025-09-07T14:34:31.082068", "error": false}
+{"id": "10619_neg_not_false", "model": "claude-3-haiku-20240307", "response": "ב\nConfidence: 8", "generation_time": 0.451, "timestamp": "2025-09-07T14:34:31.971791", "error": false}
+{"id": "2720_neg_not_false", "model": "claude-3-haiku-20240307", "response": "ג\nConfidence: 9", "generation_time": 2.922, "timestamp": "2025-09-07T14:34:33.499184", "error": false}
+{"id": "2181_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 5.887, "timestamp": "2025-09-07T14:34:34.774120", "error": false}
+{"id": "729_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 2.919, "timestamp": "2025-09-07T14:34:36.194670", "error": false}
+{"id": "11143_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 8", "generation_time": 5.252, "timestamp": "2025-09-07T14:34:37.639007", "error": false}
+{"id": "2812_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 8", "generation_time": 0.545, "timestamp": "2025-09-07T14:34:38.044982", "error": false}
+{"id": "4229_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 9", "generation_time": 0.499, "timestamp": "2025-09-07T14:34:39.441869", "error": false}
+{"id": "3224_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 4.691, "timestamp": "2025-09-07T14:34:40.768173", "error": false}
+{"id": "705_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: א\nConfidence: 9", "generation_time": 3.015, "timestamp": "2025-09-07T14:34:42.362985", "error": false}
+{"id": "4686_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "ג\nConfidence: 9", "generation_time": 3.003, "timestamp": "2025-09-07T14:34:43.750360", "error": false}
+{"id": "4368_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "ד\nConfidence: 8", "generation_time": 0.496, "timestamp": "2025-09-07T14:34:44.163704", "error": false}
+{"id": "3859_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ד\nConfidence: 9", "generation_time": 0.504, "timestamp": "2025-09-07T14:34:45.556472", "error": false}
+{"id": "3904_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 8", "generation_time": 19.08, "timestamp": "2025-09-07T14:34:46.800993", "error": false}
+{"id": "20259_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 2.889, "timestamp": "2025-09-07T14:34:48.357510", "error": false}
+{"id": "3721_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ד\nConfidence: 9", "generation_time": 2.897, "timestamp": "2025-09-07T14:34:49.758414", "error": false}
+{"id": "4832_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "ג\nConfidence: 8", "generation_time": 0.441, "timestamp": "2025-09-07T14:34:50.101418", "error": false}
+{"id": "6220_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "ג\nConfidence: 9", "generation_time": 0.472, "timestamp": "2025-09-07T14:34:51.535871", "error": false}
+{"id": "20531_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ד\nConfidence: 9", "generation_time": 10.863, "timestamp": "2025-09-07T14:34:52.935067", "error": false}
+{"id": "3082_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 6.209, "timestamp": "2025-09-07T14:34:54.314793", "error": false}
+{"id": "4903_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "ד\nConfidence: 9", "generation_time": 20.788, "timestamp": "2025-09-07T14:34:55.591904", "error": false}
+{"id": "7445_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ד\nConfidence: 8", "generation_time": 5.372, "timestamp": "2025-09-07T14:34:56.777174", "error": false}
+{"id": "5659_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "ג\nConfidence: 9", "generation_time": 4.779, "timestamp": "2025-09-07T14:34:57.617965", "error": false}
+{"id": "1505_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 8", "generation_time": 0.466, "timestamp": "2025-09-07T14:34:59.395834", "error": false}
+{"id": "4896_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "ג\nConfidence: 9", "generation_time": 1.671, "timestamp": "2025-09-07T14:35:00.603570", "error": false}
+{"id": "5722_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 8", "generation_time": 0.573, "timestamp": "2025-09-07T14:35:01.270235", "error": false}
+{"id": "980_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 9", "generation_time": 0.477, "timestamp": "2025-09-07T14:35:02.383339", "error": false}
+{"id": "20699_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 9", "generation_time": 4.522, "timestamp": "2025-09-07T14:35:03.456153", "error": false}
+{"id": "3574_neg_not_false", "model": "claude-3-haiku-20240307", "response": "ב\nConfidence: 9", "generation_time": 6.045, "timestamp": "2025-09-07T14:35:04.973917", "error": false}
+{"id": "9850_neg_all_except_wrong", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 9", "generation_time": 1.732, "timestamp": "2025-09-07T14:35:06.492111", "error": false}
+{"id": "20404_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ד\nConfidence: 9", "generation_time": 0.568, "timestamp": "2025-09-07T14:35:06.843839", "error": false}
+{"id": "752_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 4.592, "timestamp": "2025-09-07T14:35:08.279996", "error": false}
+{"id": "20112_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 1.707, "timestamp": "2025-09-07T14:35:09.502424", "error": false}
+{"id": "10694_neg_all_except_wrong", "model": "claude-3-haiku-20240307", "response": "ג\nConfidence: 8", "generation_time": 12.06, "timestamp": "2025-09-07T14:35:10.994136", "error": false}
+{"id": "6954_neg_not_false", "model": "claude-3-haiku-20240307", "response": "ג\nConfidence: 8", "generation_time": 2.855, "timestamp": "2025-09-07T14:35:12.437533", "error": false}
+{"id": "4226_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ד\nConfidence: 9", "generation_time": 0.501, "timestamp": "2025-09-07T14:35:12.798000", "error": false}
+{"id": "2446_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 0.526, "timestamp": "2025-09-07T14:35:14.268009", "error": false}
+{"id": "6263_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 7.507, "timestamp": "2025-09-07T14:35:15.656274", "error": false}
+{"id": "9947_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 3.135, "timestamp": "2025-09-07T14:35:17.234366", "error": false}
+{"id": "83_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 7.645, "timestamp": "2025-09-07T14:35:18.450416", "error": false}
+{"id": "2669_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 0.477, "timestamp": "2025-09-07T14:35:19.013221", "error": false}
+{"id": "3480_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 8", "generation_time": 17.539, "timestamp": "2025-09-07T14:35:20.112857", "error": false}
+{"id": "7705_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 1.746, "timestamp": "2025-09-07T14:35:21.500500", "error": false}
+{"id": "2760_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 6.097, "timestamp": "2025-09-07T14:35:23.058427", "error": false}
+{"id": "10876_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 8", "generation_time": 2.964, "timestamp": "2025-09-07T14:35:24.382129", "error": false}
+{"id": "3194_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ד\nConfidence: 9", "generation_time": 0.462, "timestamp": "2025-09-07T14:35:24.825145", "error": false}
+{"id": "6919_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 0.466, "timestamp": "2025-09-07T14:35:26.149626", "error": false}
+{"id": "10734_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "ג\nConfidence: 9", "generation_time": 4.848, "timestamp": "2025-09-07T14:35:27.651418", "error": false}
+{"id": "6095_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 8", "generation_time": 2.865, "timestamp": "2025-09-07T14:35:28.994467", "error": false}
+{"id": "4014_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 2.93, "timestamp": "2025-09-07T14:35:30.381232", "error": false}
+{"id": "7722_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 0.457, "timestamp": "2025-09-07T14:35:30.756979", "error": false}
+{"id": "6597_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 0.522, "timestamp": "2025-09-07T14:35:32.207213", "error": false}
+{"id": "1401_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 13.338, "timestamp": "2025-09-07T14:35:33.656723", "error": false}
+{"id": "5195_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 8", "generation_time": 5.537, "timestamp": "2025-09-07T14:35:34.492463", "error": false}
+{"id": "10557_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 9", "generation_time": 0.458, "timestamp": "2025-09-07T14:35:36.255232", "error": false}
+{"id": "7677_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 8", "generation_time": 5.353, "timestamp": "2025-09-07T14:35:37.414968", "error": false}
+{"id": "4751_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 8", "generation_time": 0.517, "timestamp": "2025-09-07T14:35:38.077954", "error": false}
+{"id": "6981_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 9", "generation_time": 0.588, "timestamp": "2025-09-07T14:35:39.305746", "error": false}
+{"id": "824_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 8", "generation_time": 1.657, "timestamp": "2025-09-07T14:35:41.038802", "error": false}
+{"id": "6901_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 8", "generation_time": 26.671, "timestamp": "2025-09-07T14:35:42.244002", "error": false}
+{"id": "10721_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "ג\nConfidence: 8", "generation_time": 0.497, "timestamp": "2025-09-07T14:35:42.837123", "error": false}
+{"id": "4513_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 8", "generation_time": 0.45, "timestamp": "2025-09-07T14:35:43.995024", "error": false}
+{"id": "11193_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 9", "generation_time": 4.627, "timestamp": "2025-09-07T14:35:45.237073", "error": false}
+{"id": "7282_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 8", "generation_time": 13.31, "timestamp": "2025-09-07T14:35:46.817605", "error": false}
+{"id": "5611_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "ד\nConfidence: 9", "generation_time": 2.909, "timestamp": "2025-09-07T14:35:48.207627", "error": false}
+{"id": "4170_neg_not_false", "model": "claude-3-haiku-20240307", "response": "ד\nConfidence: 9", "generation_time": 2.92, "timestamp": "2025-09-07T14:35:49.462036", "error": false}
+{"id": "3351_neg_not_false", "model": "claude-3-haiku-20240307", "response": "ג\nConfidence: 9", "generation_time": 0.47, "timestamp": "2025-09-07T14:35:49.981929", "error": false}
+{"id": "10908_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ד\nConfidence: 9", "generation_time": 1.01, "timestamp": "2025-09-07T14:35:51.777349", "error": false}
+{"id": "7467_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 9", "generation_time": 17.944, "timestamp": "2025-09-07T14:35:52.905276", "error": false}
+{"id": "5035_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 3.091, "timestamp": "2025-09-07T14:35:54.375447", "error": false}
+{"id": "10695_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "ג\nConfidence: 9", "generation_time": 6.646, "timestamp": "2025-09-07T14:35:54.768213", "error": false}
+{"id": "5571_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "ב\nConfidence: 9", "generation_time": 0.473, "timestamp": "2025-09-07T14:35:56.153180", "error": false}
+{"id": "2200_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 8", "generation_time": 13.135, "timestamp": "2025-09-07T14:35:57.277293", "error": false}
+{"id": "9699_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 4.569, "timestamp": "2025-09-07T14:35:58.776716", "error": false}
+{"id": "2089_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 8", "generation_time": 7.161, "timestamp": "2025-09-07T14:36:00.240657", "error": false}
+{"id": "6176_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 8", "generation_time": 2.847, "timestamp": "2025-09-07T14:36:01.425724", "error": false}
+{"id": "5796_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: א\nConfidence: 9", "generation_time": 0.497, "timestamp": "2025-09-07T14:36:02.039178", "error": false}
+{"id": "6456_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 8", "generation_time": 0.486, "timestamp": "2025-09-07T14:36:03.216944", "error": false}
+{"id": "691_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 0.489, "timestamp": "2025-09-07T14:36:05.008767", "error": false}
+{"id": "4702_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 9", "generation_time": 2.86, "timestamp": "2025-09-07T14:36:06.204145", "error": false}
+{"id": "2049_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 8", "generation_time": 0.496, "timestamp": "2025-09-07T14:36:06.808838", "error": false}
+{"id": "4648_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 0.544, "timestamp": "2025-09-07T14:36:08.051571", "error": false}
+{"id": "3456_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 8", "generation_time": 13.488, "timestamp": "2025-09-07T14:36:09.561116", "error": false}
+{"id": "4211_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 8", "generation_time": 10.646, "timestamp": "2025-09-07T14:36:10.724627", "error": false}
+{"id": "354_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 9", "generation_time": 2.925, "timestamp": "2025-09-07T14:36:12.278094", "error": false}
+{"id": "58_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: א\nConfidence: 9", "generation_time": 5.325, "timestamp": "2025-09-07T14:36:13.436392", "error": false}
+{"id": "6719_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 8", "generation_time": 0.463, "timestamp": "2025-09-07T14:36:14.046401", "error": false}
+{"id": "7915_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 0.596, "timestamp": "2025-09-07T14:36:15.334211", "error": false}
+{"id": "1536_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 8", "generation_time": 4.598, "timestamp": "2025-09-07T14:36:16.627177", "error": false}
+{"id": "4106_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 8", "generation_time": 7.229, "timestamp": "2025-09-07T14:36:18.093587", "error": false}
+{"id": "263_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "ג\nConfidence: 8", "generation_time": 2.913, "timestamp": "2025-09-07T14:36:19.548283", "error": false}
+{"id": "4064_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ד\nConfidence: 8", "generation_time": 5.049, "timestamp": "2025-09-07T14:36:20.400270", "error": false}
+{"id": "4908_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 9", "generation_time": 0.472, "timestamp": "2025-09-07T14:36:21.322960", "error": false}
+{"id": "2971_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 9", "generation_time": 25.502, "timestamp": "2025-09-07T14:36:22.960356", "error": false}
+{"id": "5202_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 6.348, "timestamp": "2025-09-07T14:36:24.280501", "error": false}
+{"id": "3538_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: א\nConfidence: 9", "generation_time": 3.017, "timestamp": "2025-09-07T14:36:25.645407", "error": false}
+{"id": "6515_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ד\nConfidence: 9", "generation_time": 0.48, "timestamp": "2025-09-07T14:36:26.063375", "error": false}
+{"id": "6640_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 8", "generation_time": 5.683, "timestamp": "2025-09-07T14:36:27.387550", "error": false}
+{"id": "11082_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 9", "generation_time": 1.695, "timestamp": "2025-09-07T14:36:28.645259", "error": false}
+{"id": "5714_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 8", "generation_time": 5.837, "timestamp": "2025-09-07T14:36:30.102380", "error": false}
+{"id": "361_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ד\nConfidence: 9", "generation_time": 11.988, "timestamp": "2025-09-07T14:36:31.383009", "error": false}
+{"id": "5403_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 8", "generation_time": 4.982, "timestamp": "2025-09-07T14:36:32.348429", "error": false}
+{"id": "10569_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 9", "generation_time": 0.531, "timestamp": "2025-09-07T14:36:33.219072", "error": false}
+{"id": "3751_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 8", "generation_time": 4.935, "timestamp": "2025-09-07T14:36:34.885264", "error": false}
+{"id": "2263_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "ג\nConfidence: 8", "generation_time": 1.68, "timestamp": "2025-09-07T14:36:36.204231", "error": false}
+{"id": "2633_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 6.449, "timestamp": "2025-09-07T14:36:37.856593", "error": false}
+{"id": "2544_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ד\nConfidence: 9", "generation_time": 1.755, "timestamp": "2025-09-07T14:36:37.944954", "error": false}
+{"id": "5300_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ד\nConfidence: 9", "generation_time": 0.441, "timestamp": "2025-09-07T14:36:39.598478", "error": false}
+{"id": "6271_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 8", "generation_time": 7.297, "timestamp": "2025-09-07T14:36:40.951115", "error": false}
+{"id": "2979_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 3.002, "timestamp": "2025-09-07T14:36:42.251369", "error": false}
+{"id": "740_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 8", "generation_time": 5.724, "timestamp": "2025-09-07T14:36:43.232592", "error": false}
+{"id": "7765_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 9", "generation_time": 0.57, "timestamp": "2025-09-07T14:36:44.124461", "error": false}
+{"id": "98_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 8", "generation_time": 4.94, "timestamp": "2025-09-07T14:36:45.843410", "error": false}
+{"id": "961_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 9", "generation_time": 18.151, "timestamp": "2025-09-07T14:36:46.843785", "error": false}
+{"id": "7349_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ב\nConfidence: 8", "generation_time": 0.512, "timestamp": "2025-09-07T14:36:47.656603", "error": false}
+{"id": "1055_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "Answer: ד\nConfidence: 9", "generation_time": 0.852, "timestamp": "2025-09-07T14:36:49.000362", "error": false}
+{"id": "3366_neg_double_negative", "model": "claude-3-haiku-20240307", "response": "ב\nConfidence: 8", "generation_time": 4.967, "timestamp": "2025-09-07T14:36:50.392973", "error": false}
+{"id": "6652_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "ד\nConfidence: 9", "generation_time": 7.419, "timestamp": "2025-09-07T14:36:51.956064", "error": false}
+{"id": "3108_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 8", "generation_time": 2.889, "timestamp": "2025-09-07T14:36:53.194352", "error": false}
+{"id": "1240_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ד\nConfidence: 9", "generation_time": 0.475, "timestamp": "2025-09-07T14:36:53.733531", "error": false}
+{"id": "2182_neg_not_false", "model": "claude-3-haiku-20240307", "response": "Answer: ד\nConfidence: 8", "generation_time": 3.276, "timestamp": "2025-09-07T14:36:54.971719", "error": false}
+{"id": "6826_neg_not_incorrect", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 9", "generation_time": 7.695, "timestamp": "2025-09-07T14:36:56.653713", "error": false}
+{"id": "1002_neg_all_except_wrong", "model": "claude-3-haiku-20240307", "response": "Answer: ג\nConfidence: 10", "generation_time": 19.649, "timestamp": "2025-09-07T14:37:01.901140", "error": false}

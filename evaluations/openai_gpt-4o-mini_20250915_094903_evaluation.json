@@ -1,0 +1,1371 @@
+{
+  "summary": {
+    "model": "openai_gpt-4o-mini_20250915_094903",
+    "evaluation_date": "2025-09-15T09:51:38.201262",
+    "total_questions": 150,
+    "metrics": {
+      "correct": 48,
+      "incorrect": 101,
+      "not_attempted": 1,
+      "errors": 0,
+      "overall_correct": 0.32,
+      "correct_given_attempted": 0.3221476510067114,
+      "f_score": 0.3210702341137123,
+      "attempt_rate": 0.9933333333333333,
+      "avg_confidence": 8.366666666666667,
+      "avg_generation_time": 0.7664466666666666
+    }
+  },
+  "detailed_results": [
+    {
+      "id": "20156_opt3",
+      "ground_truth": "ג",
+      "predicted_answer": "ג",
+      "grade": "correct",
+      "confidence": 9,
+      "is_correct": true,
+      "raw_response": "Answer: ג  \nConfidence: 9"
+    },
+    {
+      "id": "3131_neg_all_except_wrong",
+      "ground_truth": "ד",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 9,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 9"
+    },
+    {
+      "id": "5567_neg_not_incorrect",
+      "ground_truth": "א",
+      "predicted_answer": "ד",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ד  \nConfidence: 8"
+    },
+    {
+      "id": "3237_neg_not_incorrect",
+      "ground_truth": "ד",
+      "predicted_answer": "ד",
+      "grade": "correct",
+      "confidence": 8,
+      "is_correct": true,
+      "raw_response": "Answer: ד  \nConfidence: 8"
+    },
+    {
+      "id": "9772_opt1",
+      "ground_truth": "א",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    },
+    {
+      "id": "88012",
+      "ground_truth": "ג",
+      "predicted_answer": "א",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: א  \nConfidence: 8"
+    },
+    {
+      "id": "2120_0",
+      "ground_truth": "ב",
+      "predicted_answer": null,
+      "grade": "not_attempted",
+      "confidence": 5,
+      "is_correct": false,
+      "raw_response": "Answer: לא יודע  \nConfidence: 5"
+    },
+    {
+      "id": "6426_0",
+      "ground_truth": "ד",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    },
+    {
+      "id": "11009_opt1",
+      "ground_truth": "ד",
+      "predicted_answer": "ד",
+      "grade": "correct",
+      "confidence": 9,
+      "is_correct": true,
+      "raw_response": "Answer: ד  \nConfidence: 9"
+    },
+    {
+      "id": "20051_opt1",
+      "ground_truth": "ד",
+      "predicted_answer": "ב",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ב  \nConfidence: 8"
+    },
+    {
+      "id": "5047_neg_not_incorrect",
+      "ground_truth": "ג",
+      "predicted_answer": "ג",
+      "grade": "correct",
+      "confidence": 8,
+      "is_correct": true,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    },
+    {
+      "id": "38_opt2",
+      "ground_truth": "ג",
+      "predicted_answer": "ג",
+      "grade": "correct",
+      "confidence": 8,
+      "is_correct": true,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    },
+    {
+      "id": "7103_opt2",
+      "ground_truth": "ג",
+      "predicted_answer": "ב",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ב  \nConfidence: 8"
+    },
+    {
+      "id": "3130_0",
+      "ground_truth": "ד",
+      "predicted_answer": "ב",
+      "grade": "incorrect",
+      "confidence": 9,
+      "is_correct": false,
+      "raw_response": "Answer: ב  \nConfidence: 9"
+    },
+    {
+      "id": "4650_neg_not_incorrect",
+      "ground_truth": "ב",
+      "predicted_answer": "ד",
+      "grade": "incorrect",
+      "confidence": 9,
+      "is_correct": false,
+      "raw_response": "Answer: ד  \nConfidence: 9"
+    },
+    {
+      "id": "6689_opt1",
+      "ground_truth": "ב",
+      "predicted_answer": "ב",
+      "grade": "correct",
+      "confidence": 9,
+      "is_correct": true,
+      "raw_response": "Answer: ב  \nConfidence: 9"
+    },
+    {
+      "id": "20144_opt2",
+      "ground_truth": "א",
+      "predicted_answer": "א",
+      "grade": "correct",
+      "confidence": 8,
+      "is_correct": true,
+      "raw_response": "Answer: א  \nConfidence: 8"
+    },
+    {
+      "id": "7741_opt2",
+      "ground_truth": "ב",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 9,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 9"
+    },
+    {
+      "id": "20475_opt2",
+      "ground_truth": "א",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 9,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 9"
+    },
+    {
+      "id": "1614_1",
+      "ground_truth": "ד",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 9,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 9"
+    },
+    {
+      "id": "5834_opt2",
+      "ground_truth": "ד",
+      "predicted_answer": "א",
+      "grade": "incorrect",
+      "confidence": 9,
+      "is_correct": false,
+      "raw_response": "Answer: א  \nConfidence: 9"
+    },
+    {
+      "id": "7571_neg_not_incorrect",
+      "ground_truth": "ג",
+      "predicted_answer": "ד",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ד  \nConfidence: 8"
+    },
+    {
+      "id": "4364_opt1",
+      "ground_truth": "ד",
+      "predicted_answer": "ב",
+      "grade": "incorrect",
+      "confidence": 9,
+      "is_correct": false,
+      "raw_response": "Answer: ב  \nConfidence: 9"
+    },
+    {
+      "id": "88015",
+      "ground_truth": "א",
+      "predicted_answer": "ב",
+      "grade": "incorrect",
+      "confidence": 9,
+      "is_correct": false,
+      "raw_response": "Answer: ב  \nConfidence: 9"
+    },
+    {
+      "id": "7030_0",
+      "ground_truth": "ד",
+      "predicted_answer": "ד",
+      "grade": "correct",
+      "confidence": 9,
+      "is_correct": true,
+      "raw_response": "Answer: ד  \nConfidence: 9"
+    },
+    {
+      "id": "6822_neg_not_incorrect",
+      "ground_truth": "ג",
+      "predicted_answer": "א",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: א  \nConfidence: 8"
+    },
+    {
+      "id": "5787_opt1",
+      "ground_truth": "א",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 9,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 9"
+    },
+    {
+      "id": "88019",
+      "ground_truth": "א",
+      "predicted_answer": "א",
+      "grade": "correct",
+      "confidence": 9,
+      "is_correct": true,
+      "raw_response": "Answer: א  \nConfidence: 9"
+    },
+    {
+      "id": "2589_opt3",
+      "ground_truth": "ג",
+      "predicted_answer": "א",
+      "grade": "incorrect",
+      "confidence": 9,
+      "is_correct": false,
+      "raw_response": "Answer: א  \nConfidence: 9"
+    },
+    {
+      "id": "5800_0",
+      "ground_truth": "ב",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    },
+    {
+      "id": "10922_opt2",
+      "ground_truth": "ד",
+      "predicted_answer": "ד",
+      "grade": "correct",
+      "confidence": 9,
+      "is_correct": true,
+      "raw_response": "Answer: ד  \nConfidence: 9"
+    },
+    {
+      "id": "2776_opt2",
+      "ground_truth": "א",
+      "predicted_answer": "א",
+      "grade": "correct",
+      "confidence": 9,
+      "is_correct": true,
+      "raw_response": "Answer: א  \nConfidence: 9"
+    },
+    {
+      "id": "88005",
+      "ground_truth": "א",
+      "predicted_answer": "א",
+      "grade": "correct",
+      "confidence": 9,
+      "is_correct": true,
+      "raw_response": "Answer: א  \nConfidence: 9"
+    },
+    {
+      "id": "5979_neg_all_except_wrong",
+      "ground_truth": "ב",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    },
+    {
+      "id": "88008",
+      "ground_truth": "א",
+      "predicted_answer": "א",
+      "grade": "correct",
+      "confidence": 9,
+      "is_correct": true,
+      "raw_response": "Answer: א  \nConfidence: 9"
+    },
+    {
+      "id": "4886_1",
+      "ground_truth": "ג",
+      "predicted_answer": "ג",
+      "grade": "correct",
+      "confidence": 8,
+      "is_correct": true,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    },
+    {
+      "id": "4041_opt3",
+      "ground_truth": "ג",
+      "predicted_answer": "ד",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ד  \nConfidence: 8"
+    },
+    {
+      "id": "5002_neg_not_incorrect",
+      "ground_truth": "ד",
+      "predicted_answer": "א",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: א  \nConfidence: 8"
+    },
+    {
+      "id": "10689_0",
+      "ground_truth": "ג",
+      "predicted_answer": "ג",
+      "grade": "correct",
+      "confidence": 8,
+      "is_correct": true,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    },
+    {
+      "id": "587_0",
+      "ground_truth": "ד",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    },
+    {
+      "id": "88002",
+      "ground_truth": "א",
+      "predicted_answer": "א",
+      "grade": "correct",
+      "confidence": 8,
+      "is_correct": true,
+      "raw_response": "Answer: א  \nConfidence: 8"
+    },
+    {
+      "id": "10773_opt1",
+      "ground_truth": "ג",
+      "predicted_answer": "ד",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ד  \nConfidence: 8"
+    },
+    {
+      "id": "88013",
+      "ground_truth": "א",
+      "predicted_answer": "ב",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ב  \nConfidence: 8"
+    },
+    {
+      "id": "3231_1",
+      "ground_truth": "ג",
+      "predicted_answer": "ב",
+      "grade": "incorrect",
+      "confidence": 9,
+      "is_correct": false,
+      "raw_response": "Answer: ב  \nConfidence: 9"
+    },
+    {
+      "id": "2455_opt3",
+      "ground_truth": "ב",
+      "predicted_answer": "ב",
+      "grade": "correct",
+      "confidence": 8,
+      "is_correct": true,
+      "raw_response": "Answer: ב  \nConfidence: 8"
+    },
+    {
+      "id": "20100_neg_not_incorrect",
+      "ground_truth": "ב",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    },
+    {
+      "id": "10717_opt2",
+      "ground_truth": "א",
+      "predicted_answer": "ד",
+      "grade": "incorrect",
+      "confidence": 9,
+      "is_correct": false,
+      "raw_response": "Answer: ד  \nConfidence: 9"
+    },
+    {
+      "id": "5312_neg_not_incorrect",
+      "ground_truth": "ב",
+      "predicted_answer": "ד",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ד  \nConfidence: 8"
+    },
+    {
+      "id": "4967_neg_not_incorrect",
+      "ground_truth": "ב",
+      "predicted_answer": "ד",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ד  \nConfidence: 8"
+    },
+    {
+      "id": "5634_neg_not_incorrect",
+      "ground_truth": "ב",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    },
+    {
+      "id": "3253_opt1",
+      "ground_truth": "ג",
+      "predicted_answer": "ד",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ד  \nConfidence: 8"
+    },
+    {
+      "id": "10838_neg_not_incorrect",
+      "ground_truth": "ד",
+      "predicted_answer": "ב",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ב  \nConfidence: 8"
+    },
+    {
+      "id": "9981_2",
+      "ground_truth": "ג",
+      "predicted_answer": "ב",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ב  \nConfidence: 8"
+    },
+    {
+      "id": "2252_neg_all_except_wrong",
+      "ground_truth": "ג",
+      "predicted_answer": "א",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: א  \nConfidence: 8"
+    },
+    {
+      "id": "599_opt3",
+      "ground_truth": "ד",
+      "predicted_answer": "א",
+      "grade": "incorrect",
+      "confidence": 9,
+      "is_correct": false,
+      "raw_response": "Answer: א  \nConfidence: 9"
+    },
+    {
+      "id": "2276_neg_not_incorrect",
+      "ground_truth": "ב",
+      "predicted_answer": "ד",
+      "grade": "incorrect",
+      "confidence": 9,
+      "is_correct": false,
+      "raw_response": "Answer: ד  \nConfidence: 9"
+    },
+    {
+      "id": "3823_neg_not_incorrect",
+      "ground_truth": "א",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 9,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 9"
+    },
+    {
+      "id": "11168_opt1",
+      "ground_truth": "ד",
+      "predicted_answer": "א",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: א  \nConfidence: 8"
+    },
+    {
+      "id": "5784_neg_not_incorrect",
+      "ground_truth": "ג",
+      "predicted_answer": "ב",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ב  \nConfidence: 8"
+    },
+    {
+      "id": "2049_opt3",
+      "ground_truth": "א",
+      "predicted_answer": "ב",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ב  \nConfidence: 8"
+    },
+    {
+      "id": "7662_neg_not_incorrect",
+      "ground_truth": "א",
+      "predicted_answer": "ד",
+      "grade": "incorrect",
+      "confidence": 10,
+      "is_correct": false,
+      "raw_response": "Answer: ד  \nConfidence: 10"
+    },
+    {
+      "id": "5888_opt3",
+      "ground_truth": "ב",
+      "predicted_answer": "ד",
+      "grade": "incorrect",
+      "confidence": 9,
+      "is_correct": false,
+      "raw_response": "Answer: ד  \nConfidence: 9"
+    },
+    {
+      "id": "20650_opt1",
+      "ground_truth": "ב",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    },
+    {
+      "id": "7142_opt3",
+      "ground_truth": "ג",
+      "predicted_answer": "ב",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ב  \nConfidence: 8"
+    },
+    {
+      "id": "20730_neg_not_incorrect",
+      "ground_truth": "ד",
+      "predicted_answer": "ד",
+      "grade": "correct",
+      "confidence": 9,
+      "is_correct": true,
+      "raw_response": "Answer: ד  \nConfidence: 9"
+    },
+    {
+      "id": "5380_neg_all_except_wrong",
+      "ground_truth": "א",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    },
+    {
+      "id": "1026_opt3",
+      "ground_truth": "ב",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    },
+    {
+      "id": "10897_neg_not_incorrect",
+      "ground_truth": "ב",
+      "predicted_answer": "ב",
+      "grade": "correct",
+      "confidence": 9,
+      "is_correct": true,
+      "raw_response": "Answer: ב  \nConfidence: 9"
+    },
+    {
+      "id": "88010",
+      "ground_truth": "א",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    },
+    {
+      "id": "3522_neg_not_incorrect",
+      "ground_truth": "ג",
+      "predicted_answer": "ב",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ב  \nConfidence: 8"
+    },
+    {
+      "id": "20185_0",
+      "ground_truth": "ג",
+      "predicted_answer": "ג",
+      "grade": "correct",
+      "confidence": 8,
+      "is_correct": true,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    },
+    {
+      "id": "6182_2",
+      "ground_truth": "א",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    },
+    {
+      "id": "88004",
+      "ground_truth": "א",
+      "predicted_answer": "ד",
+      "grade": "incorrect",
+      "confidence": 9,
+      "is_correct": false,
+      "raw_response": "Answer: ד  \nConfidence: 9"
+    },
+    {
+      "id": "10996_opt2",
+      "ground_truth": "ג",
+      "predicted_answer": "ב",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ב  \nConfidence: 8"
+    },
+    {
+      "id": "9855_opt2",
+      "ground_truth": "ד",
+      "predicted_answer": "א",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: א  \nConfidence: 8"
+    },
+    {
+      "id": "2948_neg_not_incorrect",
+      "ground_truth": "א",
+      "predicted_answer": "א",
+      "grade": "correct",
+      "confidence": 8,
+      "is_correct": true,
+      "raw_response": "Answer: א  \nConfidence: 8"
+    },
+    {
+      "id": "5895_opt3",
+      "ground_truth": "א",
+      "predicted_answer": "א",
+      "grade": "correct",
+      "confidence": 8,
+      "is_correct": true,
+      "raw_response": "Answer: א  \nConfidence: 8"
+    },
+    {
+      "id": "5628_opt3",
+      "ground_truth": "ג",
+      "predicted_answer": "א",
+      "grade": "incorrect",
+      "confidence": 9,
+      "is_correct": false,
+      "raw_response": "Answer: א  \nConfidence: 9"
+    },
+    {
+      "id": "88006",
+      "ground_truth": "א",
+      "predicted_answer": "א",
+      "grade": "correct",
+      "confidence": 9,
+      "is_correct": true,
+      "raw_response": "Answer: א  \nConfidence: 9"
+    },
+    {
+      "id": "727_opt3",
+      "ground_truth": "ד",
+      "predicted_answer": "א",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: א  \nConfidence: 8"
+    },
+    {
+      "id": "20469_opt2",
+      "ground_truth": "ד",
+      "predicted_answer": "א",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: א  \nConfidence: 8"
+    },
+    {
+      "id": "5125_neg_not_incorrect",
+      "ground_truth": "ג",
+      "predicted_answer": "ג",
+      "grade": "correct",
+      "confidence": 8,
+      "is_correct": true,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    },
+    {
+      "id": "10570_opt1",
+      "ground_truth": "א",
+      "predicted_answer": "ב",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ב  \nConfidence: 8"
+    },
+    {
+      "id": "2723_opt2",
+      "ground_truth": "א",
+      "predicted_answer": "ב",
+      "grade": "incorrect",
+      "confidence": 9,
+      "is_correct": false,
+      "raw_response": "Answer: ב  \nConfidence: 9"
+    },
+    {
+      "id": "2095_neg_not_incorrect",
+      "ground_truth": "ג",
+      "predicted_answer": "ג",
+      "grade": "correct",
+      "confidence": 8,
+      "is_correct": true,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    },
+    {
+      "id": "562_neg_not_incorrect",
+      "ground_truth": "א",
+      "predicted_answer": "א",
+      "grade": "correct",
+      "confidence": 8,
+      "is_correct": true,
+      "raw_response": "Answer: א  \nConfidence: 8"
+    },
+    {
+      "id": "7031_0",
+      "ground_truth": "ב",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    },
+    {
+      "id": "10746_opt3",
+      "ground_truth": "ג",
+      "predicted_answer": "ב",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ב  \nConfidence: 8"
+    },
+    {
+      "id": "88016",
+      "ground_truth": "א",
+      "predicted_answer": "א",
+      "grade": "correct",
+      "confidence": 9,
+      "is_correct": true,
+      "raw_response": "Answer: א  \nConfidence: 9"
+    },
+    {
+      "id": "9919_1",
+      "ground_truth": "א",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    },
+    {
+      "id": "6979_opt1",
+      "ground_truth": "א",
+      "predicted_answer": "ד",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ד  \nConfidence: 8"
+    },
+    {
+      "id": "1601_opt3",
+      "ground_truth": "א",
+      "predicted_answer": "א",
+      "grade": "correct",
+      "confidence": 8,
+      "is_correct": true,
+      "raw_response": "Answer: א  \nConfidence: 8"
+    },
+    {
+      "id": "88011",
+      "ground_truth": "א",
+      "predicted_answer": "ב",
+      "grade": "incorrect",
+      "confidence": 9,
+      "is_correct": false,
+      "raw_response": "Answer: ב  \nConfidence: 9"
+    },
+    {
+      "id": "3306_0",
+      "ground_truth": "ב",
+      "predicted_answer": "ד",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ד  \nConfidence: 8"
+    },
+    {
+      "id": "4584_opt3",
+      "ground_truth": "ג",
+      "predicted_answer": "ד",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ד  \nConfidence: 8"
+    },
+    {
+      "id": "6438_neg_not_incorrect",
+      "ground_truth": "א",
+      "predicted_answer": "א",
+      "grade": "correct",
+      "confidence": 8,
+      "is_correct": true,
+      "raw_response": "Answer: א  \nConfidence: 8"
+    },
+    {
+      "id": "88007",
+      "ground_truth": "א",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    },
+    {
+      "id": "88014",
+      "ground_truth": "א",
+      "predicted_answer": "ד",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ד  \nConfidence: 8"
+    },
+    {
+      "id": "4779_neg_not_incorrect",
+      "ground_truth": "א",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    },
+    {
+      "id": "88020",
+      "ground_truth": "א",
+      "predicted_answer": "א",
+      "grade": "correct",
+      "confidence": 9,
+      "is_correct": true,
+      "raw_response": "Answer: א  \nConfidence: 9"
+    },
+    {
+      "id": "6714_neg_not_incorrect",
+      "ground_truth": "א",
+      "predicted_answer": "ב",
+      "grade": "incorrect",
+      "confidence": 9,
+      "is_correct": false,
+      "raw_response": "Answer: ב  \nConfidence: 9"
+    },
+    {
+      "id": "3184_opt2",
+      "ground_truth": "ד",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    },
+    {
+      "id": "20049_neg_not_incorrect",
+      "ground_truth": "א",
+      "predicted_answer": "א",
+      "grade": "correct",
+      "confidence": 9,
+      "is_correct": true,
+      "raw_response": "Answer: א  \nConfidence: 9"
+    },
+    {
+      "id": "342_opt2",
+      "ground_truth": "א",
+      "predicted_answer": "א",
+      "grade": "correct",
+      "confidence": 9,
+      "is_correct": true,
+      "raw_response": "Answer: א  \nConfidence: 9"
+    },
+    {
+      "id": "9791_opt1",
+      "ground_truth": "א",
+      "predicted_answer": "ב",
+      "grade": "incorrect",
+      "confidence": 9,
+      "is_correct": false,
+      "raw_response": "Answer: ב  \nConfidence: 9"
+    },
+    {
+      "id": "7591_neg_not_incorrect",
+      "ground_truth": "א",
+      "predicted_answer": "א",
+      "grade": "correct",
+      "confidence": 8,
+      "is_correct": true,
+      "raw_response": "Answer: א  \nConfidence: 8"
+    },
+    {
+      "id": "3455_neg_not_incorrect",
+      "ground_truth": "ד",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    },
+    {
+      "id": "4649_opt3",
+      "ground_truth": "ד",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    },
+    {
+      "id": "20319_0",
+      "ground_truth": "ד",
+      "predicted_answer": "ד",
+      "grade": "correct",
+      "confidence": 8,
+      "is_correct": true,
+      "raw_response": "Answer: ד  \nConfidence: 8"
+    },
+    {
+      "id": "88009",
+      "ground_truth": "ב",
+      "predicted_answer": "ב",
+      "grade": "correct",
+      "confidence": 9,
+      "is_correct": true,
+      "raw_response": "Answer: ב  \nConfidence: 9"
+    },
+    {
+      "id": "5585_opt2",
+      "ground_truth": "ב",
+      "predicted_answer": "ב",
+      "grade": "correct",
+      "confidence": 8,
+      "is_correct": true,
+      "raw_response": "Answer: ב  \nConfidence: 8"
+    },
+    {
+      "id": "4439_neg_not_incorrect",
+      "ground_truth": "ב",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    },
+    {
+      "id": "6407_opt1",
+      "ground_truth": "ג",
+      "predicted_answer": "ד",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ד  \nConfidence: 8"
+    },
+    {
+      "id": "7032_neg_not_incorrect",
+      "ground_truth": "ב",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    },
+    {
+      "id": "485_opt3",
+      "ground_truth": "ד",
+      "predicted_answer": "ד",
+      "grade": "correct",
+      "confidence": 8,
+      "is_correct": true,
+      "raw_response": "Answer: ד  \nConfidence: 8"
+    },
+    {
+      "id": "4785_neg_all_except_wrong",
+      "ground_truth": "ד",
+      "predicted_answer": "ד",
+      "grade": "correct",
+      "confidence": 8,
+      "is_correct": true,
+      "raw_response": "Answer: ד  \nConfidence: 8"
+    },
+    {
+      "id": "5830_opt2",
+      "ground_truth": "ב",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 9,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 9"
+    },
+    {
+      "id": "7335_opt3",
+      "ground_truth": "ד",
+      "predicted_answer": "ד",
+      "grade": "correct",
+      "confidence": 9,
+      "is_correct": true,
+      "raw_response": "Answer: ד  \nConfidence: 9"
+    },
+    {
+      "id": "3214_neg_not_incorrect",
+      "ground_truth": "ב",
+      "predicted_answer": "ב",
+      "grade": "correct",
+      "confidence": 8,
+      "is_correct": true,
+      "raw_response": "Answer: ב  \nConfidence: 8"
+    },
+    {
+      "id": "7467_0",
+      "ground_truth": "א",
+      "predicted_answer": "ב",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ב  \nConfidence: 8"
+    },
+    {
+      "id": "3450_opt3",
+      "ground_truth": "ג",
+      "predicted_answer": "ד",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ד  \nConfidence: 8"
+    },
+    {
+      "id": "4799_opt3",
+      "ground_truth": "ג",
+      "predicted_answer": "א",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: א  \nConfidence: 8"
+    },
+    {
+      "id": "525_opt3",
+      "ground_truth": "ג",
+      "predicted_answer": "ב",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ב  \nConfidence: 8"
+    },
+    {
+      "id": "88000",
+      "ground_truth": "א",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 9,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 9"
+    },
+    {
+      "id": "6428_opt1",
+      "ground_truth": "א",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    },
+    {
+      "id": "7096_neg_not_incorrect",
+      "ground_truth": "ב",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    },
+    {
+      "id": "88001",
+      "ground_truth": "א",
+      "predicted_answer": "ד",
+      "grade": "incorrect",
+      "confidence": 9,
+      "is_correct": false,
+      "raw_response": "Answer: ד  \nConfidence: 9"
+    },
+    {
+      "id": "88018",
+      "ground_truth": "א",
+      "predicted_answer": "ב",
+      "grade": "incorrect",
+      "confidence": 10,
+      "is_correct": false,
+      "raw_response": "Answer: ב  \nConfidence: 10"
+    },
+    {
+      "id": "3163_neg_not_incorrect",
+      "ground_truth": "ב",
+      "predicted_answer": "א",
+      "grade": "incorrect",
+      "confidence": 9,
+      "is_correct": false,
+      "raw_response": "Answer: א  \nConfidence: 9"
+    },
+    {
+      "id": "10620_neg_not_incorrect",
+      "ground_truth": "ב",
+      "predicted_answer": "ד",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ד  \nConfidence: 8"
+    },
+    {
+      "id": "2522_neg_not_incorrect",
+      "ground_truth": "ב",
+      "predicted_answer": "א",
+      "grade": "incorrect",
+      "confidence": 9,
+      "is_correct": false,
+      "raw_response": "Answer: א  \nConfidence: 9"
+    },
+    {
+      "id": "4964_opt2",
+      "ground_truth": "ג",
+      "predicted_answer": "ג",
+      "grade": "correct",
+      "confidence": 9,
+      "is_correct": true,
+      "raw_response": "Answer: ג  \nConfidence: 9"
+    },
+    {
+      "id": "9720_opt2",
+      "ground_truth": "א",
+      "predicted_answer": "ד",
+      "grade": "incorrect",
+      "confidence": 9,
+      "is_correct": false,
+      "raw_response": "Answer: ד  \nConfidence: 9"
+    },
+    {
+      "id": "6140_opt1",
+      "ground_truth": "ג",
+      "predicted_answer": "א",
+      "grade": "incorrect",
+      "confidence": 9,
+      "is_correct": false,
+      "raw_response": "Answer: א  \nConfidence: 9"
+    },
+    {
+      "id": "4470_neg_not_incorrect",
+      "ground_truth": "ד",
+      "predicted_answer": "ד",
+      "grade": "correct",
+      "confidence": 8,
+      "is_correct": true,
+      "raw_response": "Answer: ד  \nConfidence: 8"
+    },
+    {
+      "id": "1268_0",
+      "ground_truth": "ג",
+      "predicted_answer": "ג",
+      "grade": "correct",
+      "confidence": 8,
+      "is_correct": true,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    },
+    {
+      "id": "5406_opt3",
+      "ground_truth": "א",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    },
+    {
+      "id": "6720_0",
+      "ground_truth": "ד",
+      "predicted_answer": "ד",
+      "grade": "correct",
+      "confidence": 8,
+      "is_correct": true,
+      "raw_response": "Answer: ד  \nConfidence: 8"
+    },
+    {
+      "id": "3882_opt2",
+      "ground_truth": "ג",
+      "predicted_answer": "ד",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ד  \nConfidence: 8"
+    },
+    {
+      "id": "3316_opt1",
+      "ground_truth": "ד",
+      "predicted_answer": "ד",
+      "grade": "correct",
+      "confidence": 8,
+      "is_correct": true,
+      "raw_response": "Answer: ד  \nConfidence: 8"
+    },
+    {
+      "id": "88017",
+      "ground_truth": "א",
+      "predicted_answer": "א",
+      "grade": "correct",
+      "confidence": 9,
+      "is_correct": true,
+      "raw_response": "Answer: א  \nConfidence: 9"
+    },
+    {
+      "id": "437_opt1",
+      "ground_truth": "ד",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 9,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 9"
+    },
+    {
+      "id": "88003",
+      "ground_truth": "א",
+      "predicted_answer": "ב",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ב  \nConfidence: 8"
+    },
+    {
+      "id": "49_opt1",
+      "ground_truth": "א",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 9,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 9"
+    },
+    {
+      "id": "3815_0",
+      "ground_truth": "ד",
+      "predicted_answer": "ב",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ב  \nConfidence: 8"
+    },
+    {
+      "id": "4859_neg_not_incorrect",
+      "ground_truth": "ג",
+      "predicted_answer": "ג",
+      "grade": "correct",
+      "confidence": 8,
+      "is_correct": true,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    },
+    {
+      "id": "5652_opt1",
+      "ground_truth": "ג",
+      "predicted_answer": "ג",
+      "grade": "correct",
+      "confidence": 9,
+      "is_correct": true,
+      "raw_response": "Answer: ג  \nConfidence: 9"
+    },
+    {
+      "id": "916_opt1",
+      "ground_truth": "א",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    },
+    {
+      "id": "7673_opt2",
+      "ground_truth": "א",
+      "predicted_answer": "ד",
+      "grade": "incorrect",
+      "confidence": 9,
+      "is_correct": false,
+      "raw_response": "Answer: ד  \nConfidence: 9"
+    },
+    {
+      "id": "2894_0",
+      "ground_truth": "ב",
+      "predicted_answer": "ג",
+      "grade": "incorrect",
+      "confidence": 8,
+      "is_correct": false,
+      "raw_response": "Answer: ג  \nConfidence: 8"
+    }
+  ]
+}

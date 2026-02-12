@@ -1,0 +1,5 @@
+model,hardest_masechet,accuracy,n_questions
+claude-3-haiku,Kiddushin,0.273972602739726,73
+dictaLM,Rosh Hashanah,0.20065789473684212,304
+gemini-2.5-flash-pro,Temurah,0.1111111111111111,9
+gpt 4o mini,Kiddushin,0.273972602739726,73

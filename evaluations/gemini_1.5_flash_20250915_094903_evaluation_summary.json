@@ -1,0 +1,17 @@
+{
+  "model": "gemini_1.5_flash_20250915_094903",
+  "evaluation_date": "2025-09-15T09:51:38.211517",
+  "total_questions": 150,
+  "metrics": {
+    "correct": 43,
+    "incorrect": 103,
+    "not_attempted": 4,
+    "errors": 0,
+    "overall_correct": 0.2866666666666667,
+    "correct_given_attempted": 0.2945205479452055,
+    "f_score": 0.29054054054054057,
+    "attempt_rate": 0.9733333333333334,
+    "avg_confidence": 9.04,
+    "avg_generation_time": 0.6411266666666662
+  }
+}
